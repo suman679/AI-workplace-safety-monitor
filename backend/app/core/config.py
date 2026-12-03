@@ -20,8 +20,8 @@ class Settings(BaseSettings):
     CONFIDENCE_THRESHOLD: float = 0.50
     IMAGE_MAX_MB: int = 10
     VIDEO_MAX_MB: int = 200
-    DETECTION_IMAGE_SIZE: int = 640
-    MAX_FRAME_SIDE: int = 960
+    DETECTION_IMAGE_SIZE: int = 416
+    MAX_FRAME_SIDE: int = 640
     VIDEO_FRAME_STRIDE: int = 3
 
     @property

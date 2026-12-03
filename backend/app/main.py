@@ -21,6 +21,13 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+@app.get("/")
+def root():
+    return {
+        "message": "SafeVision AI API is running",
+        "docs": "/docs",
+        "health": "/api/health"
+    }
 
 @app.exception_handler(StarletteHTTPException)
 async def http_error(_: Request, exc: StarletteHTTPException):
